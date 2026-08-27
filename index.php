@@ -4,11 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Himshikhar Vidyalaya | CBSE Affiliated School</title>
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -20,11 +17,10 @@
 </head>
 <body class="bg-slate-50 text-slate-800">
 
-  <!-- Top Announcement Bar -->
   <div class="bg-blue-900 text-white text-xs md:text-sm py-2 px-4">
     <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
       <div class="flex items-center space-x-4">
-        <span><i class="fa-solid fa-phone mr-1.5 text-amber-400"></i> +91 98765 43210</span>
+        <span><i class="fa-solid fa-phone mr-1.5 text-amber-400"></i> +91 00000 00000</span>
         <span><i class="fa-solid fa-envelope mr-1.5 text-amber-400"></i> info@himshikharvidyalaya.edu.in</span>
       </div>
       <div class="flex items-center space-x-3">
@@ -36,11 +32,9 @@
     </div>
   </div>
 
-  <!-- Main Navbar -->
   <header class="sticky top-0 z-50 bg-white shadow-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
-        <!-- School Logo & Branding -->
         <a href="#" class="flex items-center space-x-3">
           <div class="w-12 h-12 bg-blue-900 text-white rounded-full flex items-center justify-center font-bold text-2xl shadow">
             <i class="fa-solid fa-graduation-cap"></i>
@@ -51,7 +45,6 @@
           </div>
         </a>
 
-        <!-- Desktop Menu -->
         <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-700">
           <a href="#" class="text-blue-700 hover:text-blue-900 transition">Home</a>
           <a href="#about" class="hover:text-blue-700 transition">About Us</a>
@@ -63,14 +56,12 @@
           <a href="#admissions" class="bg-amber-500 hover:bg-amber-600 text-blue-950 px-4 py-2.5 rounded-lg font-bold shadow-sm transition">Apply Online</a>
         </nav>
 
-        <!-- Mobile Menu Toggle Button -->
         <button id="mobile-menu-btn" class="lg:hidden text-2xl text-slate-700 focus:outline-none">
           <i class="fa-solid fa-bars"></i>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
       <a href="#" class="block py-2 text-blue-700 font-bold">Home</a>
       <a href="#about" class="block py-2 text-slate-700 hover:text-blue-700">About Us</a>
@@ -83,11 +74,9 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
   <section class="relative bg-gradient-to-r from-blue-950 via-blue-900 to-indigo-950 text-white py-20 lg:py-28 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <!-- Hero Text -->
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
           <div class="inline-block bg-blue-800/80 border border-blue-600 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider text-amber-300">
             Welcome to Himshikhar Vidyalaya
@@ -108,67 +97,57 @@
           </div>
         </div>
 
-        <!-- Hero Form Card (Admission Lead) -->
         <div class="lg:col-span-5 bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-2xl border border-slate-100" id="admissions">
           <div class="mb-5 text-center">
             <span class="text-xs font-bold uppercase text-amber-600 tracking-wider">Session 2026 - 2027</span>
             <h3 class="text-xl font-bold text-blue-950">Quick Admission Enquiry</h3>
           </div>
-          <form onsubmit="event.preventDefault(); alert('Enquiry Submitted Successfully!');" class="space-y-4 text-sm">
-           <div class="lg:col-span-5 bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-2xl border border-slate-100" id="admissions">
-  <div class="mb-5 text-center">
-    <span class="text-xs font-bold uppercase text-amber-600 tracking-wider">Session 2026 - 2027</span>
-    <h3 class="text-xl font-bold text-blue-950">Quick Admission Enquiry</h3>
-  </div>
+          
+          <form action="process-form.php" method="POST" class="space-y-4 text-sm">
+            <div>
+              <label class="block font-medium mb-1 text-slate-700">Student's Name *</label>
+              <input type="text" name="student_name" required placeholder="Enter student's full name" class="w-full px-3.5 py-2.5 border rounded-lg focus:ring-2 focus:ring-blue-600 focus:outline-none" />
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block font-medium mb-1 text-slate-700">Admission For *</label>
+                <select name="admission_class" required class="w-full px-3.5 py-2.5 border rounded-lg bg-white focus:ring-2 focus:ring-blue-600 focus:outline-none">
+                  <option value="">Select Class...</option>
+                  <option value="Nursery">Nursery</option>
+                  <option value="KG 1">KG 1</option>
+                  <option value="KG 2">KG 2</option>
+                  <option value="Class 1-5">Class 1 - 5</option>
+                  <option value="Class 6-8">Class 6 - 8</option>
+                  <option value="Class 9-10">Class 9 - 10</option>
+                  <option value="Class 11-12">Class 11 - 12</option>
+                </select>
+              </div>
+              <div>
+                <label class="block font-medium mb-1 text-slate-700">Mobile No *</label>
+                <input type="tel" name="mobile" required placeholder="10-digit number" class="w-full px-3.5 py-2.5 border rounded-lg focus:ring-2 focus:ring-blue-600 focus:outline-none" />
+              </div>
+            </div>
 
-  <form action="process-form.php" method="POST" class="space-y-4 text-sm">
-    <div>
-      <label class="block font-medium mb-1 text-slate-700">Student's Name *</label>
-      <input type="text" name="student_name" required placeholder="Enter student's full name" class="w-full px-3.5 py-2.5 border rounded-lg" />
-    </div>
-    
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-      <div>
-        <label class="block font-medium mb-1 text-slate-700">Admission For *</label>
-        <select name="admission_class" required class="w-full px-3.5 py-2.5 border rounded-lg bg-white">
-          <option value="">Select Class...</option>
-          <option value="Nursery">Nursery</option>
-          <option value="KG 1">KG 1</option>
-          <option value="KG 2">KG 2</option>
-          <option value="Class 1-5">Class 1 - 5</option>
-          <option value="Class 6-8">Class 6 - 8</option>
-          <option value="Class 9-10">Class 9 - 10</option>
-          <option value="Class 11-12">Class 11 - 12</option>
-        </select>
-      </div>
-      <div>
-        <label class="block font-medium mb-1 text-slate-700">Mobile No *</label>
-        <input type="tel" name="mobile" required placeholder="10-digit number" class="w-full px-3.5 py-2.5 border rounded-lg" />
-      </div>
-    </div>
+            <div>
+              <label class="block font-medium mb-1 text-slate-700">Parent's Email</label>
+              <input type="email" name="email" placeholder="example@domain.com" class="w-full px-3.5 py-2.5 border rounded-lg focus:ring-2 focus:ring-blue-600 focus:outline-none" />
+            </div>
 
-    <div>
-      <label class="block font-medium mb-1 text-slate-700">Parent's Email</label>
-      <input type="email" name="email" placeholder="example@domain.com" class="w-full px-3.5 py-2.5 border rounded-lg" />
-    </div>
+            <div>
+              <label class="block font-medium mb-1 text-slate-700">Address / City</label>
+              <input type="text" name="address" placeholder="Locality, City" class="w-full px-3.5 py-2.5 border rounded-lg focus:ring-2 focus:ring-blue-600 focus:outline-none" />
+            </div>
 
-    <div>
-      <label class="block font-medium mb-1 text-slate-700">Address / City</label>
-      <input type="text" name="address" placeholder="Locality, City" class="w-full px-3.5 py-2.5 border rounded-lg" />
-    </div>
-
-    <button type="submit" class="w-full bg-blue-900 hover:bg-blue-950 text-white font-bold py-3 rounded-lg shadow-md">
-      Submit Enquiry
-    </button>
-  </form>
-  </div>
+            <button type="submit" class="w-full bg-blue-900 hover:bg-blue-950 text-white font-bold py-3 rounded-lg shadow-md transition duration-200">
+              Submit Enquiry
+            </button>
           </form>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Key Statistics Banner -->
   <section class="bg-white border-b border-slate-200 py-8 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
@@ -192,7 +171,6 @@
     </div>
   </section>
 
-  <!-- About Section -->
   <section class="py-16 bg-slate-50" id="about">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -238,7 +216,6 @@
     </div>
   </section>
 
-  <!-- Key Pillars / Features Section -->
   <section class="py-16 bg-white" id="academics">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-12">
@@ -247,7 +224,6 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Feature 1 -->
         <div class="p-6 rounded-xl border border-slate-200 hover:shadow-xl transition-all duration-300 group bg-slate-50">
           <div class="w-14 h-14 bg-blue-100 text-blue-900 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-blue-900 group-hover:text-white transition">
             <i class="fa-solid fa-brain"></i>
@@ -258,7 +234,6 @@
           </p>
         </div>
 
-        <!-- Feature 2 -->
         <div class="p-6 rounded-xl border border-slate-200 hover:shadow-xl transition-all duration-300 group bg-slate-50">
           <div class="w-14 h-14 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-amber-600 group-hover:text-white transition">
             <i class="fa-solid fa-shield-halved"></i>
@@ -269,7 +244,6 @@
           </p>
         </div>
 
-        <!-- Feature 3 -->
         <div class="p-6 rounded-xl border border-slate-200 hover:shadow-xl transition-all duration-300 group bg-slate-50">
           <div class="w-14 h-14 bg-green-100 text-green-700 rounded-xl flex items-center justify-center text-2xl mb-5 group-hover:bg-green-700 group-hover:text-white transition">
             <i class="fa-solid fa-chalkboard-user"></i>
@@ -283,11 +257,9 @@
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="bg-blue-950 text-slate-300 pt-16 pb-8 border-t-4 border-amber-500" id="contact">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-        <!-- Col 1: About -->
         <div class="space-y-4">
           <div class="flex items-center space-x-2">
             <i class="fa-solid fa-graduation-cap text-2xl text-amber-400"></i>
@@ -298,7 +270,6 @@
           </p>
         </div>
 
-        <!-- Col 2: Quick Links -->
         <div>
           <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4 border-b border-blue-800 pb-2">Quick Links</h4>
           <ul class="space-y-2 text-xs">
@@ -310,7 +281,6 @@
           </ul>
         </div>
 
-        <!-- Col 3: Student Resources -->
         <div>
           <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4 border-b border-blue-800 pb-2">Student Corner</h4>
           <ul class="space-y-2 text-xs">
@@ -322,7 +292,6 @@
           </ul>
         </div>
 
-        <!-- Col 4: Contact Info -->
         <div>
           <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4 border-b border-blue-800 pb-2">Contact Us</h4>
           <ul class="space-y-3 text-xs text-slate-400">
@@ -332,7 +301,7 @@
             </li>
             <li class="flex items-center space-x-2">
               <i class="fa-solid fa-phone text-amber-400"></i>
-              <span>+91 000000 / 0000000</span>
+              <span>+91 00000 00000 / 0000-000000</span>
             </li>
             <li class="flex items-center space-x-2">
               <i class="fa-solid fa-envelope text-amber-400"></i>
@@ -353,7 +322,6 @@
     </div>
   </footer>
 
-  <!-- Script for Mobile Menu Toggle -->
   <script>
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
